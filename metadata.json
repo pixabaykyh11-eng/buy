@@ -1,0 +1,6 @@
+{
+  "name": "무료배송 판정 계산기",
+  "description": "상품 정가, 할인 금액, 무료배송 기준을 입력해 최종 결제 금액과 배송 판정 및 부족분을 즉시 확인하는 단일 파일 커머스 계산기입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
